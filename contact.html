@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Us | Olatech Design Expert</title>
+<meta name="description" content="Contact Olatech Design Expert by email or through the contact form.">
+<meta name="theme-color" content="#07101f">
+
+<meta property="og:title" content="Contact Us | Olatech Design Expert"><meta property="og:description" content="Contact Olatech Design Expert by email or through the contact form."><meta property="og:type" content="website"><meta property="og:site_name" content="Olatech Design Expert">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container nav">
+  <a class="brand" href="index.html" aria-label="Olatech Design Expert home"><img src="assets/logo.png" width="64" height="46" alt="Olatech Design Expert"></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks" aria-label="Main"><a class="link" href="index.html">Home</a><a class="link" href="about.html">About</a><a class="link" href="services.html">Services</a><a class="link" href="portfolio.html">Portfolio</a><a class="link" href="contact.html" aria-current="page">Contact</a>
+    <div class="nav-cta"><a class="link" id="accountLink" href="login.html">Sign in</a><a class="btn btn-primary btn-sm" href="services.html">Get Started</a></div>
+  </nav>
+</div></header>
+<main id="main">
+<div class="container page-head"><p class="eyebrow">Contact us</p><h1>Tell us about your project</h1><p class="lead">Send a message and we will reply by email.</p></div>
+<section class="section tight"><div class="container detail-grid">
+<form class="card form" id="contactForm" novalidate>
+<div class="form-2"><div class="field"><label for="cName">Name</label><input id="cName" name="name" autocomplete="name" required maxlength="200"></div>
+<div class="field"><label for="cEmail">Email</label><input id="cEmail" name="email" type="email" autocomplete="email" required maxlength="320"></div></div>
+<div class="field"><label for="cSubject">Subject</label><input id="cSubject" name="subject" required maxlength="300"></div>
+<div class="field"><label for="cMessage">Message</label><textarea id="cMessage" name="message" required maxlength="5000"></textarea></div>
+<div class="hp" aria-hidden="true"><label for="cWebsite">Leave this empty</label><input id="cWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="form-msg" id="contactMsg" role="status"></p>
+<button class="btn btn-primary" type="submit" id="contactBtn">Send message</button>
+</form>
+<aside class="card sticky-card"><h3>Olatech Design Expert</h3>
+<dl class="kv" style="margin-top:16px"><dt>Email</dt><dd><a href="mailto:olatechdesignexpert@gmail.com">olatechdesignexpert@gmail.com</a></dd></dl>
+<div class="actions" style="margin-top:20px"><a class="btn btn-ghost" href="mailto:olatechdesignexpert@gmail.com">Contact Us by email</a></div>
+<p class="muted" style="margin-top:18px;font-size:.9rem">Ready to order? <a href="services.html">Choose a service</a> and check out online.</p></aside>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="foot-grid">
+    <div class="foot-brand"><img src="assets/logo.png" width="73" height="52" alt="Olatech Design Expert"><p>Olatech Design Expert helps businesses establish, improve and grow their online presence through Shopify design, SEO and Google integrations.</p></div>
+    <div><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul id="footServices"><li><a href="services.html">All services</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:olatechdesignexpert@gmail.com">olatechdesignexpert@gmail.com</a></li><li><a href="dashboard.html">Client dashboard</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms and Conditions</a></li></ul></div>
+  </div>
+  <div class="copyright"><span>&copy; 2026 Olatech Design Expert. All Rights Reserved.</span><span>Secure card payments powered by Bachs</span></div>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
